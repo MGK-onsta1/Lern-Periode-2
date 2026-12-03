@@ -188,7 +188,8 @@ namespace Morse
                         var packet = _node.Decrypt(line);
                         if (packet == null)
                         {
-                            reason = $"Verbindung zu {Endpoint} abgelehnt: falsches Passwort.";
+                            // Aufgabe 5 (gelöst von Claude, 03.12.2026): freundlichere Meldung
+                            reason = $"🔒 Jemand ({Endpoint}) wollte mitchatten, hat aber ein anderes Passwort. Sag ihm das richtige Passwort, dann klappt es!";
                             break;
                         }
                         _node.OnPacket(this, packet);

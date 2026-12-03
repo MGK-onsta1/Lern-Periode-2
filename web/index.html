@@ -634,7 +634,8 @@ let mode = "morse";
 const input = $("input");
 function updatePreview() {
   const v = input.value.trim();
-  $("preview").textContent = !v ? "" : mode === "text" ? "→ " + encode(v) : "→ " + decode(v);
+  const asText = mode === "text" || /[A-Za-zÄÖÜäöüß0-9]/.test(v);
+  $("preview").textContent = !v ? "" : asText ? "→ " + encode(v) : "→ " + decode(v);
   $("preview").classList.toggle("mono", mode === "text");
 }
 input.addEventListener("input", updatePreview);
@@ -655,7 +656,10 @@ function setMode(next) {
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => setMode(b.dataset.mode));
 
 function send() {
-  const morse = cleanMorse(mode === "text" ? encode(input.value) : input.value);
+  // Fehler vom 03.12.: Im Morse-Modus wurde normaler Text (z. B. „Test“) als „?“ verschickt.
+  // Enthält die Eingabe Buchstaben oder Ziffern, wird sie zuerst in Morsecode übersetzt.
+  const looksLikeText = /[A-Za-zÄÖÜäöüß0-9]/.test(input.value);
+  const morse = cleanMorse(mode === "text" || looksLikeText ? encode(input.value) : input.value);
   if (!morse || !joined) return;
   ws.send(encrypt({ T: "msg", N: myName, M: morse }));
   addMsg(myName, morse, true);

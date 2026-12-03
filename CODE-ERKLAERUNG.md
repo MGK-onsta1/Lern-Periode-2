@@ -136,6 +136,12 @@ benutzen `ChatNode.DefaultPort`, und die WLAN-Suche schickt den Port automatisch
 **Aber:** Alle Freunde brauchen dann die neue Version, sonst klopfen sie noch an Port 47800 an.
 Der Browser-Chat hat einen eigenen Port (`WebBridge.DefaultPort = 47802`), der bleibt gleich.
 
+### Ganz einfach gesagt (03.12.2026 – auch von Claude, nicht von mir)
+
+1. **Nonce:** Das Nonce ist wie ein neuer Zufalls-Stempel für jede Nachricht. Gäbe es immer denselben Stempel, könnte ein Angreifer zwei Nachrichten vergleichen und etwas herausfinden.
+2. **Anderes Passwort:** Mein Programm kann das „Hallo“ vom Freund nicht entschlüsseln. Darum schreibt es eine Meldung in den Chat und legt auf.
+3. **Port:** Der Port steht nur einmal im Code (`DefaultPort` in `ChatNode.cs`). Dort ändere ich 47800 zu 48000. Meine Freunde brauchen dann auch die neue Version.
+
 ---
 
 ## Deine Aufgabe (ohne KI!)
