@@ -364,3 +364,28 @@ Ich will die zwei offenen Fehler beheben und endlich mit Freunden testen.
 - [ ] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
 - [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
 - [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
+
+# 04.12.2026 | Projekt: Morse-Übersetzer
+
+## Heute
+Ich habe heute nicht am Code gearbeitet. Ich habe nur ein Video geschaut, damit ich das Programm besser verstehe:
+- https://youtu.be/ObcGBT4ZWEU?si=wQhN9GHfk0L8ggpz
+
+Danach habe ich an **Cybersecurity** weitergelernt und ein bisschen für **Französisch** gelernt:
+- https://youtu.be/QtaiceqB_o0?si=v7j5mbHAxBt-hTqs
+- https://youtu.be/qitjsJce2XI?si=_cxufG_Yj714-v9x
+- https://youtu.be/ZS8l0eDcexM?si=wu98330kIxMO414T
+
+**Status:** nicht fertig – die 4 Arbeitspakete habe ich noch nicht gemacht.
+
+## Zusammenfassung
+Ich habe nur Videos geschaut, damit ich das Programm besser verstehe. Ausserdem habe ich an Cybersecurity weitergelernt und ein bisschen für Französisch gelernt. Die zwei Fehler sind noch offen und mit Freunden habe ich noch nicht getestet.
+
+## Ausblick
+Nächstes Mal will ich die zwei offenen Fehler beheben und endlich mit Freunden testen.
+
+## Nächstes Mal (4 Arbeitspakete)
+- [ ] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
+- [ ] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
+- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
+- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
