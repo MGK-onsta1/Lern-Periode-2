@@ -420,10 +420,10 @@ Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat d
 Nächstes Mal will ich endlich mit 2 Freunden testen und einem Freund erklären, wie die Verschlüsselung funktioniert.
 
 ## Nächstes Mal (4 Arbeitspakete)
-- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
-- [ ] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
-- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
-- [ ] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
+- [x] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
+- [x] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
+- [x] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
+- [x] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
 
 # 11.12.2026 (Nachmittag) | Projekt: Morse-Übersetzer
 
