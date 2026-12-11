@@ -385,7 +385,42 @@ Ich habe nur Videos geschaut, damit ich das Programm besser verstehe. Ausserdem 
 Nächstes Mal will ich die zwei offenen Fehler beheben und endlich mit Freunden testen.
 
 ## Nächstes Mal (4 Arbeitspakete)
-- [ ] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
-- [ ] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
+- [x] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
+- [x] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
 - [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
 - [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
+
+# 11.12.2026 | Projekt: Morse-Übersetzer
+
+## Heute
+Ich habe die zwei offenen Fehler behoben und die **Version 1.2.2** gemacht: **https://github.com/MGK-onsta1/Morse-Uebersetzer**
+
+**Hilfe:** **Claude** (eine KI) hat die zwei Fehler gefunden, repariert und getestet, nicht ich.
+
+Fehler:
+- Bei einem falschen Passwort kam manchmal noch die alte Meldung „abgebrochen“. Der Grund: Ein Programm hat manchmal aufgelegt, bevor sein eigenes „Hallo“ verschickt war. Jetzt wartet es darauf. → behoben
+- Die graue Morse-Zeile im Chat war unten abgeschnitten. Der Grund: Beim Strich „−“ (ein Mathe-Minus) hat Windows von selbst die Mathe-Schrift „Cambria Math“ genommen, und die ist viel höher. Jetzt nehme ich einen normalen Strich „–“. → behoben
+
+<img width="720" alt="Vorher: Morse-Zeile unten abgeschnitten" src="bilder/1112-ap2-morse-zeile-vorher.png" />
+
+<img width="720" alt="Nachher: Morse-Zeile ganz sichtbar, Emojis gehen auch" src="bilder/1112-ap2-morse-zeile-nachher.png" />
+
+Test: 40-mal zwei Chat-Programme mit verschiedenen Passwörtern verbunden. Vorher kam einmal „abgebrochen“, jetzt 40 von 40 Mal die neue Meldung.
+
+Gelernt habe ich:
+- Ein Zeichen kann gleich aussehen, aber ein anderes sein („−“ und „–“). Das Programm behandelt sie verschieden.
+- Eine Reparatur kann etwas anderes kaputt machen. Die erste Lösung hat die Emojis zu Kästchen gemacht, darum haben wir sie wieder geändert.
+
+**Status:** nicht ganz fertig – 2 von 4 Arbeitspaketen sind fertig. Mit Freunden habe ich noch nicht getestet und erklärt habe ich es auch noch nicht.
+
+## Zusammenfassung
+Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat die Fehler repariert. Der Test mit Freunden und das Erklären fehlen noch.
+
+## Ausblick
+Nächstes Mal will ich endlich mit 2 Freunden testen und einem Freund erklären, wie die Verschlüsselung funktioniert.
+
+## Nächstes Mal (4 Arbeitspakete)
+- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
+- [ ] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
+- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
+- [ ] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
