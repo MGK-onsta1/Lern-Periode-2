@@ -419,8 +419,10 @@ Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat d
 ## Ausblick
 Nächstes Mal will ich endlich mit 2 Freunden testen und einem Freund erklären, wie die Verschlüsselung funktioniert.
 
-## Nächstes Mal (4 Arbeitspakete)
+## Nächstes Mal (6 Arbeitspakete)
 - [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
 - [ ] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
+- [ ] **Handy testen:** ein Freund chattet mit dem Handy über den QR-Code mit, klappt alles?
+- [ ] **Fehler notieren:** aufschreiben, was beim Test mit Freunden nicht klappt
 - [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
 - [ ] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
