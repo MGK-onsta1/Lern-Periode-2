@@ -409,6 +409,12 @@ Gelernt habe ich:
 
 **Status:** nicht ganz fertig – 2 von 4 Arbeitspaketen sind fertig. Mit Freunden habe ich noch nicht getestet und erklärt habe ich es auch noch nicht.
 
+**Vorbereitung für die offenen Arbeitspakete (mit Claude, Ordner `ila-1112/`):**
+- [ ] **AP1 Test mit Freunden:** Claude kann das nicht für mich machen. Es gibt jetzt eine Checkliste: [Testanleitung](ila-1112/ap1-ap2-testanleitung-freunde.md)
+- [ ] **AP2 Falsches Passwort:** Claude hat es vorab getestet: Mit falschem Passwort lässt sich keine Nachricht entschlüsseln, dann kommt die 🔒-Meldung ([Ausgabe](ila-1112/demo-ausgabe.txt)). Der echte Test mit einem Freund fehlt noch.
+- [ ] **AP3 Selbst erklären:** Spickzettel zu Schlüssel, AES und Prüfsumme: [Spickzettel](ila-1112/ap3-spickzettel-verschluesselung.md). Erklären muss ich es selbst.
+- [ ] **AP4 Selbst ändern:** 3 Ideen für kleine Änderungen: [Vorschläge](ila-1112/ap4-vorschlaege-selbst-aendern.md). Ändern muss ich selbst, ohne KI.
+
 ## Zusammenfassung
 Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat die Fehler repariert. Der Test mit Freunden und das Erklären fehlen noch.
 
