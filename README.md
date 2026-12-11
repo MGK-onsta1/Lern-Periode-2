@@ -387,8 +387,8 @@ Nächstes Mal will ich die zwei offenen Fehler beheben und endlich mit Freunden 
 ## Nächstes Mal (4 Arbeitspakete)
 - [x] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
 - [x] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
-- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
-- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
+- [x] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
+- [x] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
 
 # 11.12.2026 | Projekt: Morse-Übersetzer
 
