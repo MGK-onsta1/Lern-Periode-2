@@ -419,6 +419,37 @@ Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat d
 ## Ausblick
 Nächstes Mal will ich endlich mit 2 Freunden testen und einem Freund erklären, wie die Verschlüsselung funktioniert.
 
+## Nächstes Mal (4 Arbeitspakete)
+- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
+- [ ] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
+- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
+- [ ] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
+
+# 11.12.2026 (Nachmittag) | Projekt: Morse-Übersetzer
+
+## Heute
+Ich habe die **Version 1.2.2** auf meinem Laptop getestet. **Claude** (eine KI) hat dafür meinen Laptop selbst gesteuert: Es hat das Programm gestartet, ist mit einem Test-Namen online gegangen und hat im Browser einen zweiten Chat-Partner geöffnet. Dann gingen zwei Nachrichten hin und zurück.
+
+**Hilfe:** Den Test und den Screenshot hat Claude gemacht, nicht ich.
+
+Ergebnis:
+- Die graue Morse-Zeile ist jetzt bei beiden Nachrichten ganz zu sehen. → Fehler wirklich behoben
+- Im Programm kann man mit sich selbst testen: Das Programm ist der eine Partner, die Browser-Seite (`http://localhost:...`) der andere.
+
+<img width="720" alt="Test-Chat zwischen Laptop und Browser, Morse-Zeile ganz sichtbar" src="bilder/1112-nachmittag-test-chat-laptop-browser.jpg" />
+
+Gelernt habe ich:
+- Zwei Programme auf dem gleichen Laptop können nicht gleichzeitig online gehen, weil sie denselben Port brauchen. Mit dem Browser als zweitem Partner geht es trotzdem.
+- Man sollte nach einer Reparatur nochmals selbst schauen, ob der Fehler wirklich weg ist.
+
+**Status:** fertig – der Test hat geklappt. Mit Freunden habe ich immer noch nicht getestet.
+
+## Zusammenfassung
+Claude hat die Version 1.2.2 auf meinem Laptop getestet. Die Morse-Zeile ist nicht mehr abgeschnitten. Der Test mit Freunden fehlt noch.
+
+## Ausblick
+Nächstes Mal will ich endlich mit Freunden testen und selbst erklären, wie die Verschlüsselung funktioniert.
+
 ## Nächstes Mal (6 Arbeitspakete)
 - [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
 - [ ] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
