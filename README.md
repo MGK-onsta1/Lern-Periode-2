@@ -457,3 +457,41 @@ Nächstes Mal will ich endlich mit Freunden testen und selbst erklären, wie die
 - [ ] **Fehler notieren:** aufschreiben, was beim Test mit Freunden nicht klappt
 - [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
 - [ ] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
+
+# 18.12.2026 | Projekt: Morse-Übersetzer
+
+## Heute
+Ich wollte meine 6 Arbeitspakete machen. **Claude** (eine KI) konnte meinen Laptop nicht steuern (die Ordner werden für Cloud-Sitzungen nicht freigegeben). Darum hat Claude einen **Test-Server** gebaut, der genau gleich verschlüsselt wie mein Programm, und damit meine echte Webseite auf zwei nachgebauten Handys (iPhone und Android) getestet.
+
+**Hilfe:** Den Test, die Screenshots und die Fehler-Liste hat Claude gemacht, nicht ich. Alles ist im Ordner [`ila-1812/`](ila-1812/).
+
+- [ ] **AP1 Test mit Freunden:** nicht gemacht – dafür braucht es echte Freunde. Checkliste: [Testanleitung](ila-1112/ap1-ap2-testanleitung-freunde.md)
+- [x] **AP2 Falsches Passwort testen:** Mit dem Passwort „Geheim“ statt „geheim“ kommt auf dem Handy: „Falsches Passwort – frag deinen Freund nach dem richtigen.“ (nur mit dem Test-Server, nicht mit einem Freund)
+
+<img width="360" alt="Handy: Meldung bei falschem Passwort" src="bilder/1812-ap2-falsches-passwort-handy.png" />
+
+- [x] **AP3 Handy testen:** iPhone und Android treten bei und schicken sich Nachrichten. Die Morse-Zeile ist ganz sichtbar. (Handys im Browser nachgebaut, nicht über den QR-Code und das Internet)
+
+<img width="360" alt="Handy-Chat iPhone" src="bilder/1812-ap3-handy-chat-iphone.png" /> <img width="360" alt="Handy-Chat Android" src="bilder/1812-ap3-handy-chat-android.png" />
+
+- [x] **AP4 Fehler notieren:** 2 kleine Fehler gefunden: Emojis verschwinden im Browser ohne Warnung, und auf dem Handy verdeckt das Farb-Kästchen den Text „DIT · DAH“. → [Fehler-Liste](ila-1812/fehler-notiert.md)
+- [ ] **AP5 Selbst erklären:** muss ich selbst machen. Spickzettel: [Verschlüsselung](ila-1112/ap3-spickzettel-verschluesselung.md)
+- [ ] **AP6 Selbst ändern:** muss ich selbst machen, ohne KI. Ideen: [Vorschläge](ila-1112/ap4-vorschlaege-selbst-aendern.md)
+
+Gelernt habe ich:
+- Man kann ein Programm testen, ohne es zu starten, wenn man den Server nachbaut – aber das ersetzt keinen echten Test.
+- Ein Handy-Bildschirm ist schmal: Dinge, die am Laptop nebeneinander passen, können sich auf dem Handy überdecken.
+
+**Status:** nicht ganz fertig – 3 von 6 Arbeitspaketen gemacht (mit Claude). Test mit Freunden, Erklären und selbst Ändern fehlen noch.
+
+## Zusammenfassung
+Claude hat meine Webseite auf zwei nachgebauten Handys getestet. Chatten und die Meldung bei falschem Passwort funktionieren. Dabei wurden zwei kleine Fehler gefunden und aufgeschrieben. Der echte Test mit Freunden fehlt immer noch.
+
+## Ausblick
+Nächstes Mal teste ich wirklich mit Freunden und erkläre die Verschlüsselung selbst.
+
+## Nächstes Mal (4 Arbeitspakete)
+- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link und QR-Code chatten, auch mit falschem Passwort
+- [ ] **Fehler-Liste ergänzen:** Fehler vom Freunde-Test in [fehler-notiert.md](ila-1812/fehler-notiert.md) eintragen
+- [ ] **Selbst erklären:** einem Freund die Verschlüsselung erklären (Schlüssel, AES, Prüfsumme) – mit dem Spickzettel
+- [ ] **Selbst ändern:** ohne KI einen der 2 Fehler selbst reparieren (z. B. Warnung, wenn ein Emoji nicht gesendet werden kann)

@@ -1,0 +1,8 @@
+Schlüssel aus 'geheim': 887eb89a2b82c982c6ab4dcaa7d1afe1 ...
+Schlüssel aus 'Geheim': b1a47b66eb7c991e027038733ad3e9ba ...  (ein Buchstabe anders -> ganz anderer Schlüssel)
+Gleiche Nachricht 2x verschlüsselt:
+   IXrOGNfM1ZpXJni2E17CghGZN/OBxwZjLWFYHztckZUlTBth3GKvOIY57OgY+KQK+0VlbV+4Dkz1hrop1P/7pLwLnQ==
+   im57sEn3I/fafhaqlLYjD9nwvDEuwzLkmSkO+hdZxbLe7T5wpxWvxDBZLJ13+SPS/tSMdLV+TBXHxghxGqwjZw5Ahw==  (anders, wegen zufälliger Nonce)
+Richtiges Passwort 'geheim' -> {'T': 'msg', 'N': 'Anna', 'M': 'Hallo'}
+Falsches Passwort  'Geheim' -> None  -> Programm zeigt die 🔒-Meldung
+Ein Bit verändert (Angriff) -> None  -> Prüfsumme (Tag) merkt es
