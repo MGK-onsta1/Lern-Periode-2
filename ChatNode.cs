@@ -88,9 +88,17 @@ namespace Morse
             client.NoDelay = true;
             var peer = new Peer(this, client, endpoint);
             lock (_lock) _peers.Add(peer);
+            // Zuerst „hallo“ abschicken und sich merken, wann es draussen ist (siehe RunAsync).
+            peer.HelloSent = peer.SendAsync(new Packet("hello", Name, ""));
             _ = peer.RunAsync();
-            _ = peer.SendAsync(new Packet("hello", Name, ""));
         }
+
+        /// <summary>
+        /// Diese Meldung sehen beide Seiten, wenn die Passwörter nicht gleich sind –
+        /// egal, wer zuerst auflegt.
+        /// </summary>
+        public static string WrongPasswordMessage(string endpoint) =>
+            $"🔒 Du und {endpoint} habt nicht dasselbe Passwort. Sagt euch das richtige Passwort, dann klappt es!";
 
         private void OnPacket(Peer peer, Packet packet)
         {
@@ -167,6 +175,8 @@ namespace Morse
 
             public string Endpoint { get; }
             public string? Name { get; internal set; }
+            /// <summary>Ist fertig, sobald unser „hallo“ an diesen Freund verschickt ist.</summary>
+            internal Task HelloSent { get; set; } = Task.CompletedTask;
 
             internal Peer(ChatNode node, TcpClient client, string endpoint)
             {
@@ -179,17 +189,24 @@ namespace Morse
             internal async Task RunAsync()
             {
                 string? reason = null;
+                bool friendHungUp = false;   // true = der Freund hat selbst sauber aufgelegt
                 try
                 {
                     using var reader = new StreamReader(_client.GetStream(), Encoding.UTF8);
                     string? line;
-                    while ((line = await reader.ReadLineAsync()) != null)
+                    while (true)
                     {
+                        line = await reader.ReadLineAsync();
+                        if (line == null) { friendHungUp = true; break; }
                         var packet = _node.Decrypt(line);
                         if (packet == null)
                         {
                             // Aufgabe 5 (gelöst von Claude, 03.12.2026): freundlichere Meldung
-                            reason = $"🔒 Jemand ({Endpoint}) wollte mitchatten, hat aber ein anderes Passwort. Sag ihm das richtige Passwort, dann klappt es!";
+                            reason = WrongPasswordMessage(Endpoint);
+                            // Fehler vom 03.12.2026 (behoben 11.12.2026): Wir legen erst auf, wenn unser
+                            // eigenes „hallo“ wirklich verschickt ist. Vorher haben wir manchmal zu früh
+                            // aufgelegt, und der Freund hat nur „Verbindung abgebrochen“ gesehen.
+                            try { await HelloSent.WaitAsync(TimeSpan.FromSeconds(2)); } catch (Exception) { }
                             break;
                         }
                         _node.OnPacket(this, packet);
@@ -197,10 +214,14 @@ namespace Morse
                 }
                 catch (Exception) { }
 
-                // Der andere hat die Verbindung zugemacht, bevor er „hallo“ sagen konnte.
-                // Das passiert vor allem, wenn sein Passwort nicht zu unserem passt.
+                // Der Freund hat selbst aufgelegt, bevor er „hallo“ sagen konnte.
+                // Das passiert fast immer, wenn sein Passwort nicht zu unserem passt.
+                // Darum zeigen wir dann dieselbe Meldung wie oben.
+                // Ist die Verbindung dagegen kaputtgegangen (WLAN weg, „Offline gehen“), sagen wir das ehrlich.
                 if (reason == null && Name == null)
-                    reason = $"Verbindung zu {Endpoint} abgebrochen – habt ihr beide dasselbe Passwort?";
+                    reason = friendHungUp
+                        ? WrongPasswordMessage(Endpoint)
+                        : $"Verbindung zu {Endpoint} abgebrochen.";
                 Close();
                 _node.OnClosed(this, reason);
             }

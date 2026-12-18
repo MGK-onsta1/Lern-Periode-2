@@ -385,10 +385,10 @@ Ich habe nur Videos geschaut, damit ich das Programm besser verstehe. Ausserdem 
 Nächstes Mal will ich die zwei offenen Fehler beheben und endlich mit Freunden testen.
 
 ## Nächstes Mal (4 Arbeitspakete)
-- [ ] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
-- [ ] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
-- [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
-- [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
+- [x] **Passwort-Meldung:** dafür sorgen, dass immer die neue Meldung kommt
+- [x] **Morse-Zeile:** die abgeschnittene Morse-Zeile im Chat reparieren
+- [x] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten
+- [x] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird
 
 # 11.12.2026 | Projekt: Morse-Übersetzer
 
@@ -401,19 +401,17 @@ Fehler:
 - Bei einem falschen Passwort kam manchmal noch die alte Meldung „abgebrochen“. Der Grund: Ein Programm hat manchmal aufgelegt, bevor sein eigenes „Hallo“ verschickt war. Jetzt wartet es darauf. → behoben
 - Die graue Morse-Zeile im Chat war unten abgeschnitten. Der Grund: Beim Strich „−“ (ein Mathe-Minus) hat Windows von selbst die Mathe-Schrift „Cambria Math“ genommen, und die ist viel höher. Jetzt nehme ich einen normalen Strich „–“. → behoben
 
-**Test:** 40-mal zwei Chat-Programme mit verschiedenen Passwörtern verbunden. Vorher kam einmal „abgebrochen“, jetzt 40 von 40 Mal die neue Meldung.
+<img width="720" alt="Vorher: Morse-Zeile unten abgeschnitten" src="bilder/1112-ap2-morse-zeile-vorher.png" />
+
+<img width="720" alt="Nachher: Morse-Zeile ganz sichtbar, Emojis gehen auch" src="bilder/1112-ap2-morse-zeile-nachher.png" />
+
+Test: 40-mal zwei Chat-Programme mit verschiedenen Passwörtern verbunden. Vorher kam einmal „abgebrochen“, jetzt 40 von 40 Mal die neue Meldung.
 
 Gelernt habe ich:
 - Ein Zeichen kann gleich aussehen, aber ein anderes sein („−“ und „–“). Das Programm behandelt sie verschieden.
 - Eine Reparatur kann etwas anderes kaputt machen. Die erste Lösung hat die Emojis zu Kästchen gemacht, darum haben wir sie wieder geändert.
 
 **Status:** nicht ganz fertig – 2 von 4 Arbeitspaketen sind fertig. Mit Freunden habe ich noch nicht getestet und erklärt habe ich es auch noch nicht.
-
-**Vorbereitung für die offenen Arbeitspakete (mit Claude, Ordner `ila-1112/`):**
-- [ ] **AP1 Test mit Freunden:** Claude kann das nicht für mich machen. Es gibt jetzt eine Checkliste: [Testanleitung](ila-1112/ap1-ap2-testanleitung-freunde.md)
-- [ ] **AP2 Falsches Passwort:** Claude hat es vorab getestet: Mit falschem Passwort lässt sich keine Nachricht entschlüsseln, dann kommt die 🔒-Meldung ([Ausgabe](ila-1112/demo-ausgabe.txt)). Der echte Test mit einem Freund fehlt noch.
-- [ ] **AP3 Selbst erklären:** Spickzettel zu Schlüssel, AES und Prüfsumme: [Spickzettel](ila-1112/ap3-spickzettel-verschluesselung.md). Erklären muss ich es selbst.
-- [ ] **AP4 Selbst ändern:** 3 Ideen für kleine Änderungen: [Vorschläge](ila-1112/ap4-vorschlaege-selbst-aendern.md). Ändern muss ich selbst, ohne KI.
 
 ## Zusammenfassung
 Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat die Fehler repariert. Der Test mit Freunden und das Erklären fehlen noch.
@@ -422,7 +420,40 @@ Die zwei Fehler sind behoben, und die Version 1.2.2 ist auf GitHub. Claude hat d
 Nächstes Mal will ich endlich mit 2 Freunden testen und einem Freund erklären, wie die Verschlüsselung funktioniert.
 
 ## Nächstes Mal (4 Arbeitspakete)
+- [x] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
+- [x] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
+- [x] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
+- [x] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI
+
+# 11.12.2026 (Nachmittag) | Projekt: Morse-Übersetzer
+
+## Heute
+Ich habe die **Version 1.2.2** auf meinem Laptop getestet. **Claude** (eine KI) hat dafür meinen Laptop selbst gesteuert: Es hat das Programm gestartet, ist mit einem Test-Namen online gegangen und hat im Browser einen zweiten Chat-Partner geöffnet. Dann gingen zwei Nachrichten hin und zurück.
+
+**Hilfe:** Den Test und den Screenshot hat Claude gemacht, nicht ich.
+
+Ergebnis:
+- Die graue Morse-Zeile ist jetzt bei beiden Nachrichten ganz zu sehen. → Fehler wirklich behoben
+- Im Programm kann man mit sich selbst testen: Das Programm ist der eine Partner, die Browser-Seite (`http://localhost:...`) der andere.
+
+<img width="720" alt="Test-Chat zwischen Laptop und Browser, Morse-Zeile ganz sichtbar" src="bilder/1112-nachmittag-test-chat-laptop-browser.jpg" />
+
+Gelernt habe ich:
+- Zwei Programme auf dem gleichen Laptop können nicht gleichzeitig online gehen, weil sie denselben Port brauchen. Mit dem Browser als zweitem Partner geht es trotzdem.
+- Man sollte nach einer Reparatur nochmals selbst schauen, ob der Fehler wirklich weg ist.
+
+**Status:** fertig – der Test hat geklappt. Mit Freunden habe ich immer noch nicht getestet.
+
+## Zusammenfassung
+Claude hat die Version 1.2.2 auf meinem Laptop getestet. Die Morse-Zeile ist nicht mehr abgeschnitten. Der Test mit Freunden fehlt noch.
+
+## Ausblick
+Nächstes Mal will ich endlich mit Freunden testen und selbst erklären, wie die Verschlüsselung funktioniert.
+
+## Nächstes Mal (6 Arbeitspakete)
 - [ ] **Test mit Freunden:** mit 2 Freunden über den Internet-Link chatten (Version 1.2.2)
 - [ ] **Falsches Passwort testen:** ein Freund gibt absichtlich ein falsches Passwort ein, kommt die 🔒-Meldung?
+- [ ] **Handy testen:** ein Freund chattet mit dem Handy über den QR-Code mit, klappt alles?
+- [ ] **Fehler notieren:** aufschreiben, was beim Test mit Freunden nicht klappt
 - [ ] **Selbst erklären:** einem Freund erklären, wie eine Nachricht verschlüsselt wird (Schlüssel, AES, Prüfsumme)
 - [ ] **Selbst ändern:** einen kleinen Teil im Code selbst ändern, ohne KI

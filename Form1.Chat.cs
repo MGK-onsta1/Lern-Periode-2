@@ -658,7 +658,11 @@ namespace Morse
                 rtbChat.AppendText(MorseTable.MorseToText(e.Text) + "\n");
                 rtbChat.SelectionColor = Color.Gray;
                 rtbChat.SelectionFont = new Font("Consolas", 9.5F);
-                rtbChat.AppendText("           " + MorseTable.Pretty(e.Text) + "\n");
+                // Fehler vom 03.12.2026 (behoben 11.12.2026): Diese graue Morse-Zeile war unten abgeschnitten.
+                // Grund: Beim Strich „−“ (Mathe-Minus) nimmt das Chatfenster von selbst die Schrift
+                // „Cambria Math“. Die ist viel höher, darum hat die Zeile nicht mehr gepasst.
+                // Lösung: Hier nehmen wir den normalen Gedankenstrich „–“. Der bleibt in Consolas.
+                rtbChat.AppendText("           " + MorseTable.Pretty(e.Text).Replace('−', '–') + "\n");
             }
             rtbChat.ScrollToCaret();
         }
