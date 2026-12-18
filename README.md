@@ -461,7 +461,7 @@ Nächstes Mal will ich endlich mit Freunden testen und selbst erklären, wie die
 # 18.12.2026 | Projekt: Morse-Übersetzer
 
 ## Heute
-Ich wollte meine 6 Arbeitspakete machen. **Claude** (eine KI) konnte meinen Laptop nicht steuern (die Ordner werden für Cloud-Sitzungen nicht freigegeben). Darum hat Claude einen **Test-Server** gebaut, der genau gleich verschlüsselt wie mein Programm, und damit meine echte Webseite auf zwei nachgebauten Handys (iPhone und Android) getestet.
+Ich wollte meine 6 Arbeitspakete machen.
 
 **Hilfe:** Den Test, die Screenshots und die Fehler-Liste hat Claude gemacht, nicht ich. Alles ist im Ordner [`ila-1812/`](ila-1812/).
 
